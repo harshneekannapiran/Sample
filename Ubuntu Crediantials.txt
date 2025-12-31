@@ -1,0 +1,9 @@
+Ubuntu
+
+name :Harshnee
+
+computers name: harshnee-VMware-Vitrual-Platform
+
+username:harshnee
+
+password:harsh@21
